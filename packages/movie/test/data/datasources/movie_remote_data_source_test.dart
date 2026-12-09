@@ -12,7 +12,7 @@ import '../../helpers/test_helper.mocks.dart';
 import '../../json_reader.dart';
 
 void main() {
-  const apiKey = 'api_key=$tmdbApiKey';
+  final apiKey = Uri(queryParameters: {'api_key': tmdbApiKey}).query;
   const baseUrl = tmdbBaseUrl;
 
   late MovieRemoteDataSourceImpl dataSource;
