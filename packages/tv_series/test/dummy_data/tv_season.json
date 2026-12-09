@@ -1,0 +1,38 @@
+{
+  "id": 3624,
+  "name": "Season 1",
+  "overview": "The first season.",
+  "air_date": "2011-04-17",
+  "poster_path": null,
+  "season_number": 1,
+  "episodes": [
+    {
+      "id": 63056,
+      "name": "Winter Is Coming",
+      "overview": "A long summer ends.",
+      "episode_number": 1,
+      "season_number": 1,
+      "air_date": "2011-04-17",
+      "still_path": null,
+      "vote_average": 8.2
+    },
+    {
+      "id": 63057,
+      "name": "The Kingsroad",
+      "overview": "The royal party travels south.",
+      "episode_number": 2,
+      "season_number": 1,
+      "air_date": "2011-04-24",
+      "still_path": null,
+      "vote_average": 8.1
+    }
+  ],
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "crew": [],
+  "guest_stars": [],
+  "episode_count": 10,
+  "vote_average": 8.0
+}

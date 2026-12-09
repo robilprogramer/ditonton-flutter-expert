@@ -1,0 +1,26 @@
+# Shared by the app and every module under packages/ (each package includes
+# this file from its own analysis_options.yaml).
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/build/**"
+    - "**/*.mocks.dart"
+    - android/**
+    - ios/**
+    - build/**
+  language:
+    strict-casts: false
+    strict-raw-types: true
+
+linter:
+  rules:
+    - always_declare_return_types
+    - avoid_dynamic_calls
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_locals
+    - prefer_single_quotes
+    - sort_child_properties_last
+    - unawaited_futures
+    - use_super_parameters

@@ -1,0 +1,30 @@
+/// TV Series feature module of the Ditonton app.
+library;
+
+export 'src/data/datasources/tv_series_local_data_source.dart';
+export 'src/data/datasources/tv_series_remote_data_source.dart';
+export 'src/data/repositories/tv_series_repository_impl.dart';
+export 'src/domain/entities/tv_season.dart';
+export 'src/domain/entities/tv_series.dart';
+export 'src/domain/entities/tv_series_detail.dart';
+export 'src/domain/repositories/tv_series_repository.dart';
+export 'src/domain/usecases/get_airing_today_tv_series.dart';
+export 'src/domain/usecases/get_popular_tv_series.dart';
+export 'src/domain/usecases/get_top_rated_tv_series.dart';
+export 'src/domain/usecases/get_tv_season_details.dart';
+export 'src/domain/usecases/get_tv_series_detail.dart';
+export 'src/domain/usecases/get_tv_series_recommendations.dart';
+export 'src/domain/usecases/get_tv_series_watchlist.dart';
+export 'src/domain/usecases/get_tv_series_watchlist_status.dart';
+export 'src/domain/usecases/remove_tv_series_watchlist.dart';
+export 'src/domain/usecases/save_tv_series_watchlist.dart';
+export 'src/domain/usecases/search_tv_series.dart';
+export 'src/presentation/bloc/tv_season/tv_season_bloc.dart';
+export 'src/presentation/bloc/tv_series_detail/tv_series_detail_bloc.dart';
+export 'src/presentation/bloc/tv_series_list/tv_series_list_bloc.dart';
+export 'src/presentation/bloc/tv_series_watchlist_status/tv_series_watchlist_status_bloc.dart';
+export 'src/presentation/pages/tv_series_detail_page.dart';
+export 'src/presentation/pages/tv_series_home_page.dart';
+export 'src/presentation/pages/tv_series_list_page.dart';
+export 'src/presentation/pages/tv_series_search_page.dart';
+export 'src/presentation/pages/tv_series_watchlist_page.dart';

@@ -1,0 +1,30 @@
+/// Movie feature module of the Ditonton app.
+library;
+
+export 'src/data/datasources/movie_local_data_source.dart';
+export 'src/data/datasources/movie_remote_data_source.dart';
+export 'src/data/repositories/movie_repository_impl.dart';
+export 'src/domain/entities/movie.dart';
+export 'src/domain/entities/movie_detail.dart';
+export 'src/domain/repositories/movie_repository.dart';
+export 'src/domain/usecases/get_movie_detail.dart';
+export 'src/domain/usecases/get_movie_recommendations.dart';
+export 'src/domain/usecases/get_now_playing_movies.dart';
+export 'src/domain/usecases/get_popular_movies.dart';
+export 'src/domain/usecases/get_top_rated_movies.dart';
+export 'src/domain/usecases/get_watchlist_movies.dart';
+export 'src/domain/usecases/get_watchlist_status.dart';
+export 'src/domain/usecases/remove_watchlist.dart';
+export 'src/domain/usecases/save_watchlist.dart';
+export 'src/domain/usecases/search_movies.dart';
+export 'src/presentation/bloc/movie_detail/movie_detail_bloc.dart';
+export 'src/presentation/bloc/movie_list/movie_list_bloc.dart';
+export 'src/presentation/bloc/movie_watchlist_status/movie_watchlist_status_bloc.dart';
+export 'src/presentation/pages/home_movie_page.dart';
+export 'src/presentation/pages/movie_detail_page.dart';
+export 'src/presentation/pages/popular_movies_page.dart';
+export 'src/presentation/pages/search_movies_page.dart';
+export 'src/presentation/pages/top_rated_movies_page.dart';
+export 'src/presentation/pages/watchlist_movies_page.dart';
+export 'src/presentation/widgets/movie_card.dart';
+export 'src/presentation/widgets/movie_list_views.dart';

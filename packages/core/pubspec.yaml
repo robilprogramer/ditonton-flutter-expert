@@ -1,0 +1,35 @@
+name: core
+description: Shared building blocks (theme, errors, database, network, analytics) for the Ditonton app.
+publish_to: none
+version: 1.0.0
+resolution: workspace
+
+environment:
+  sdk: ^3.9.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dartz: ^0.10.1
+  equatable: ^2.1.0
+  firebase_analytics: ^13.1.0
+  firebase_core: ^5.2.0
+  firebase_crashlytics: ^6.1.0
+  google_fonts: ^6.3.3
+  http: ^1.6.0
+  path: ^1.9.1
+  sqflite: ^2.4.6
+  material_ui: ^1.11.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  assets:
+    - assets/
+    - assets/certificates/
